@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>EasyCook</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="header">🍳 EasyCook - Beginner Recipes</div>
+
+<!-- MAGGI -->
+<div class="card">
+    <img src="maggi.jpg" class="img">
+    <h2>Maggi</h2>
+    <button onclick="toggleRecipe('maggi')">View Recipe</button>
+    <div id="maggi" class="recipe-content"></div>
+</div>
+
+<!-- TEA -->
+<div class="card">
+    <img src="tea.jpg" class="img">
+    <h2>Tea</h2>
+    <button onclick="toggleRecipe('tea')">View Recipe</button>
+    <div id="tea" class="recipe-content"></div>
+</div>
+
+<!-- EGG FRY -->
+<div class="card">
+    <img src="egg.jpg" class="img">
+    <h2>Egg Fry</h2>
+    <button onclick="toggleRecipe('egg')">View Recipe</button>
+    <div id="egg" class="recipe-content"></div>
+</div>
+
+<!-- RICE -->
+<div class="card">
+    <img src="rice.jpg" class="img">
+    <h2>Rice</h2>
+    <button onclick="toggleRecipe('rice')">View Recipe</button>
+    <div id="rice" class="recipe-content"></div>
+</div>
+
+<!-- SANDWICH -->
+<div class="card">
+    <img src="sandwich.jpg" class="img">
+    <h2>Grilled Sandwich 🇺🇸</h2>
+    <button onclick="toggleRecipe('sandwich')">View Recipe</button>
+    <div id="sandwich" class="recipe-content"></div>
+</div>
+
+<!-- PASTA -->
+<div class="card">
+    <img src="pasta.jpg" class="img">
+    <h2>White Sauce Pasta 🇮🇹</h2>
+    <button onclick="toggleRecipe('pasta')">View Recipe</button>
+    <div id="pasta" class="recipe-content"></div>
+</div>
+
+<!-- FRIED RICE -->
+<div class="card">
+    <img src="friedrice.jpg" class="img">
+    <h2>Fried Rice 🇨🇳</h2>
+    <button onclick="toggleRecipe('friedrice')">View Recipe</button>
+    <div id="friedrice" class="recipe-content"></div>
+</div>
+
+<!-- OMELETTE -->
+<div class="card">
+    <img src="omelette.jpg" class="img">
+    <h2>Cheese Omelette 🇫🇷</h2>
+    <button onclick="toggleRecipe('omelette')">View Recipe</button>
+    <div id="omelette" class="recipe-content"></div>
+</div>
+
+<script>
+function toggleRecipe(id) {
+    let box = document.getElementById(id);
+
+    if (box.innerHTML === "") {
+
+        if(id === "maggi") {
+            box.innerHTML = `
+            <div class="recipe-box">
+            <p class="ing">🧾 Ingredients: Noodles, Water, Masala</p>
+            <ol>
+                <li>Boil water</li>
+                <li>Add noodles</li>
+                <li>Add masala</li>
+                <li>Cook 2 minutes</li>
+            </ol></div>`;
+        }
+
+        if(id === "tea") {
+            box.innerHTML = `
+            <div class="recipe-box">
+            <p class="ing">🧾 Ingredients: Water, Milk, Tea powder, Sugar</p>
+            <ol>
+                <li>Boil water</li>
+                <li>Add tea powder</li>
+                <li>Add milk + sugar</li>
+                <li>Boil 2 minutes</li>
+            </ol></div>`;
+        }
+
+        if(id === "egg") {
+            box.innerHTML = `
+            <div class="recipe-box">
+            <p class="ing">🧾 Ingredients: Egg, Oil, Salt</p>
+            <ol>
+                <li>Heat oil</li>
+                <li>Break egg</li>
+                <li>Add salt</li>
+                <li>Cook 2-3 minutes</li>
+            </ol></div>`;
+        }
+
+        if(id === "rice") {
+            box.innerHTML = `
+            <div class="recipe-box">
+            <p class="ing">🧾 Ingredients: Rice, Water</p>
+            <ol>
+                <li>Wash rice</li>
+                <li>Add water</li>
+                <li>Cook 10-15 minutes</li>
+            </ol></div>`;
+        }
+
+        if(id === "sandwich") {
+            box.innerHTML = `
+            <div class="recipe-box">
+            <p class="ing">🧾 Ingredients: Bread, Butter, Veggies</p>
+            <ol>
+                <li>Spread butter</li>
+                <li>Add veggies</li>
+                <li>Grill 5 minutes</li>
+            </ol></div>`;
+        }
+
+        if(id === "pasta") {
+            box.innerHTML = `
+            <div class="recipe-box">
+            <p class="ing">🧾 Ingredients: Pasta, Milk, Butter</p>
+            <ol>
+                <li>Boil pasta</li>
+                <li>Prepare sauce</li>
+                <li>Mix and cook</li>
+            </ol></div>`;
+        }
+
+        if(id === "friedrice") {
+            box.innerHTML = `
+            <div class="recipe-box">
+            <p class="ing">🧾 Ingredients: Rice, Veggies, Soy sauce</p>
+            <ol>
+                <li>Heat oil</li>
+                <li>Add veggies</li>
+                <li>Add rice + sauce</li>
+            </ol></div>`;
+        }
+
+        if(id === "omelette") {
+            box.innerHTML = `
+            <div class="recipe-box">
+            <p class="ing">🧾 Ingredients: Egg, Cheese, Salt</p>
+            <ol>
+                <li>Beat egg</li>
+                <li>Add cheese</li>
+                <li>Cook 2-3 minutes</li>
+            </ol></div>`;
+        }
+
+    } else {
+        box.innerHTML = "";
+    }
+}
+</script>
+
+</body>
+</html>
